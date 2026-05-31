@@ -1,0 +1,21 @@
+{
+  "name": "smart-parking-lot-system",
+  "version": "1.0.0",
+  "description": "Low-Level Design for a Smart Parking Lot Backend System",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --verbose",
+    "test:watch": "jest --watch"
+  },
+  "keywords": ["parking", "lld", "low-level-design", "backend"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"]
+  }
+}
